@@ -1,0 +1,2 @@
+# iailab_Intro_Assignment
+IAIlab_입문과제_하민경
