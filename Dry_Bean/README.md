@@ -14,11 +14,11 @@
 
 | 순서 | 파일 | 내용 |
 |---|---|---|
-| 1 | [drybean_EDA](Dry_Bean/drybean_EDA.ipynb) | 품종별 분포와 변수 간 관계 확인 |
-| 2 | [model_baseline](Dry_Bean/model_baseline.ipynb) | 기본 설정 모델 비교, MLP 학습, 오류 분석 |
-| 3 | [DryBean_Feature_Experiment](Dry_Bean/DryBean_Feature_Experiment.ipynb) | 변수 제거, PCA, SIRA와 DERMASON 오류 줄이기 |
-| 4 | [drybean_Hyperparameter_Experiment](Dry_Bean/drybean_Hyperparameter_Experiment.ipynb) | 교차검증으로 설정 확정, 최종 테스트 |
-| 5 | [DryBean_DataSize_Experiment](Dry_Bean/DryBean_DataSize_Experiment.ipynb) | 학습 데이터 크기별 비교 (5, 10, 30, 100%) |
+| 1 | [drybean_EDA](drybean_EDA.ipynb) | 품종별 분포와 변수 간 관계 확인 |
+| 2 | [model_baseline](model_baseline.ipynb) | 기본 설정 모델 비교, MLP 학습, 오류 분석 |
+| 3 | [DryBean_Feature_Experiment](DryBean_Feature_Experiment.ipynb) | 변수 제거, PCA, SIRA와 DERMASON 오류 줄이기 |
+| 4 | [drybean_Hyperparameter_Experiment](drybean_Hyperparameter_Experiment.ipynb) | 교차검증으로 설정 확정, 최종 테스트 |
+| 5 | [DryBean_DataSize_Experiment](DryBean_DataSize_Experiment.ipynb) | 학습 데이터 크기별 비교 (5, 10, 30, 100%) |
 
 각 노트북은 따로 실행할 수 있습니다.
 
